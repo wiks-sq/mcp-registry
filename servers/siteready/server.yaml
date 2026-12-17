@@ -1,0 +1,17 @@
+name: siteready
+type: remote
+meta:
+  category: devops
+  tags:
+    - security
+    - devops
+    - website
+    - audit
+    - remote
+about:
+  title: SiteReady
+  description: Website launch audit: TLS, security headers, redirects, SPF/DKIM/DMARC and AI crawler access for any domain.
+  icon: https://www.google.com/s2/favicons?domain=marginnotes.me&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://siteready.marginnotes.me/mcp
